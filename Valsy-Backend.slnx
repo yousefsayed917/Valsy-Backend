@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="NUGET-SETUP.md" />
+    <File Path="nuget.config" />
+  </Folder>
   <Project Path="Valsy.Api/Valsy.Api.csproj" />
   <Project Path="Valsy.Application/Valsy.Application.csproj" />
   <Project Path="Valsy.Domain/Valsy.Domain.csproj" />
